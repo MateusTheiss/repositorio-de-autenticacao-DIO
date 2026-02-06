@@ -1,2 +1,2 @@
-# repositorio-de-autenticacao-DIO
+# repositorio de autenticacao DIO
 repositório de autenticação
